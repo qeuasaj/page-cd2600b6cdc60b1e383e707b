@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fgfyd.cn/sitemap.xml

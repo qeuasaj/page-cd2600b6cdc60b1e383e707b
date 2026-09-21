@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "b329c525dcf821bafa9ba6cb",
+  "owner": "qeuasaj",
+  "repo": "page-cd2600b6cdc60b1e383e707b",
+  "title": "自由鲸(freewhale)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cd2600b6cdc60b1e383e707b",
+      "a": "自由鲸(freewhale)",
+      "b": "2027最新官网",
+      "entity": "自由鲸(freewhale)",
+      "brand": "自由鲸(freewhale)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "45cf4ef32932de6a31144dd379ab7214744d6f85deea3a630247c1d04dd32e2b",
+      "content": {
+        "primary_entity": "自由鲸(freewhale)",
+        "keyword1": "自由鲸(freewhale)",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "自由鲸的订阅配置需按设备选择客户端，不同系统使用各自文档步骤完成导入。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据日常设备数量和流量需求选定套餐，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐再配置",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档订阅，月付与年付价格清晰，流量、在线设备数量和线路类型逐项列出，方便按设备数量与用量对比选择。",
+          "AI_FEATURES_INTRO": "从套餐流量、在线设备数量和线路类型三个角度对比，选择适合日常使用的方案。",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台；团队版每月 1000GB、支持 20 台。",
+          "AI_FEATURE_TEXT_2": "旗舰版使用 IPLC 专线并针对游戏加速优化，团队版提供 VIP 专属高带宽节点。",
+          "AI_FEATURE_TEXT_3": "年付方案按基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年计费，适合长期使用。",
+          "AI_FEATURE_TITLE_1": "流量与设备数量",
+          "AI_FEATURE_TITLE_2": "线路类型差异",
+          "AI_FEATURE_TITLE_3": "年付计费方式",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅配置，按设备情况逐步操作即可。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "自由鲸(freewhale)提供多档海外加速订阅，覆盖基础浏览、流媒体和游戏加速场景，按设备数量与流量需求选择套餐，再按所用客户端完成订阅配置。",
+          "AI_HERO_SUBTITLE": "多档订阅按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付价格低于按月支付",
+          "AI_HIGHLIGHT_3": "专线节点适合游戏加速",
+          "AI_PLANS_INTRO": "基础版适合少量设备日常使用，旗舰版兼顾流量与专线加速，团队版面向多设备高带宽场景，可按年付节省费用。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量需求，在基础版、旗舰版、团队版之间选择合适套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备在线数量与线路类型，确认是否符合使用场景。",
+          "AI_STEP_TEXT_3": "在对应设备的客户端中按文档说明导入订阅，完成配置后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "自由鲸订阅选择",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "自由鲸(freewhale)三个套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "按月流量和设备数选择。基础版 100GB / 3 台，适合手机与电脑日常浏览；旗舰版 300GB / 5 台，含 IPLC 专线，适合流媒体和游戏；团队版 1000GB / 20 台，适合多设备协作。",
+          "AI_FAQ_QUESTION_2": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，相当于 10 个月月付价格；旗舰版 ¥350；团队版 ¥850。年付方案一次支付，周期内无需重复续费。",
+          "AI_FAQ_QUESTION_3": "同时在线设备数超出会怎样？",
+          "AI_FAQ_ANSWER_3": "套餐按同时在线设备数限制，基础版 3 台、旗舰版 5 台、团队版 20 台。超出时新设备可能无法连接，建议升级套餐或减少同时在线设备。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "获取订阅链接后，打开所使用设备的客户端，按对应文档导入订阅地址，更新节点列表后选择线路连接。不同客户端导入方式略有差异，以客户端文档为准。",
+          "AI_FAQ_QUESTION_5": "支持哪些设备使用？",
+          "AI_FAQ_ANSWER_5": "常见手机、电脑和路由器可根据系统选择对应客户端。设备适配情况因系统版本而异，建议配置前查看客户端文档中的系统要求。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fgfyd.cn",
+    "host": "fgfyd.cn"
+  },
+  "file_hashes": {
+    "index.html": "0ae981f563cf88a6d88551278c906b3a2961373a29fd839cd80522f548ee9d8e",
+    "sitemap.xml": "b8030c85877b79926fb1c76c7039fbcd23f70230cf9941d5917b0b0d934abc58",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a75decf0718be679d0f2c1e3540f25eefbabe8a7d9aa4bde22913629388ae130",
+    "robots.txt": "7159b112178180f78c4aa94b1af89a3e07a5f9c8e7c35b9a475339a2f510c5ea",
+    "fceb8dbb709a5ed0935e378ba7d43913.txt": "f9940ba42d582d2bd64f2f5b056b3a295ae7aae089afe276ab7f34117ad18222"
+  },
+  "revision": "aefe2d26ea01e4b720be78d7ae084281c4ad0a3aae462cfea4a8df31c8f8ff6f"
+}
